@@ -1,0 +1,5 @@
+/* Hide the "helpful" virtual character in source mode */
+.workspace-leaf-content[data-mode="source"] .cm-indent {
+    min-width: 0px !important;
+}
+
